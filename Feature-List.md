@@ -20,7 +20,7 @@ Stock Overflow, a Stack Overflow clone, is a website for users to ask questions 
 <li>All users can view questions</li>
 
 
-<h2>4. Repsonses</h2>
+<h2>4. Responses</h2>
 <li>Logged in users can make a response to a question thread</li>
 <li>Logged in users can edit or delete their own responses</li>
 <li>All users can view responses</li>
