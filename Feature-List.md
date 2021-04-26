@@ -15,7 +15,7 @@ Stock Overflow, a Stack Overflow clone, is a website for users to ask questions 
 
 <h2>3. Questions</h2>
 <li>Logged in users can ask questions which creates a new thread</li>
-<li>logged in users can edit or delete their own questions</li>
+<li>Logged in users can edit or delete their own questions</li>
 <li>Logged in users can select a category or tag when creating a question</li>
 <li>All users can view questions</li>
 
