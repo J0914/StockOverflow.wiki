@@ -25,14 +25,16 @@ Stock Overflow, a Stack Overflow clone, is a website for users to ask questions 
 <li>Logged in users can edit or delete their own responses</li>
 <li>All users can view responses</li>
 
-<h2>5. Searches</h2>
+<h2>5. Upvote and Downvote</h2>
+<li>Logged in users can upvote or downvote a response</li>
+<li>Logged in users can upvote or downvote the questions</li>
+
+<h2>6. Searches</h2>
 <li>All users can search for questions</li>
 <li>Searches can be sorted by newest and votes and possibly relevance</li>
 
 
-<h2>6. Upvote and Downvote</h2>
-<li>Logged in users can upvote or downvote a response</li>
-<li>Logged in users can upvote or downvote the questions</li>
+
 
 <h2>7. Bonus Features</h2>
 <li>Browse questions by category</li>
