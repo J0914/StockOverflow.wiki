@@ -48,7 +48,7 @@
                         </li>
                     </ul>
                 </li>
-                <li>When I enter invalid data on the log-up form:
+                <li>When I enter invalid data on the log-in form:
                     <ul>
                         <li>I would like the website to inform me of the validations I failed to pass, and repopulate
                             the form with my valid entries (except my password).
