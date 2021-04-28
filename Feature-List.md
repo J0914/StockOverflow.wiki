@@ -64,8 +64,8 @@
     * I can Respond to the specific Question
     <!-- * I can Respond to other Responses -->
 
-### Some Details about Responses
-* 
+<!-- ### Some Details about Responses
+*  -->
 
 ## Search
 
