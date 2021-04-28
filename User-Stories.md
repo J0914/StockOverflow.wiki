@@ -48,7 +48,7 @@
     * I can write and submit a new Question
       * So that it will create a new thread where I can seek answers from other users.
 
-### Viewing Question Threads
+### Viewing Question Threads and Responses
 
 * As a logged-in or logged-out user, I want to be able to view all Question threads and see their associated Responses
   * When I'm on the `/questions` page:
@@ -64,9 +64,22 @@
     * I can Respond to the specific Question
     <!-- * I can Respond to other Responses -->
 
-### Some Details about Responses
+<!-- ### Some Details about Responses
+*  -->
 
 ## Search
 
 * As a logged-in or logged-out user, I want to be able to use the search bar to locate information related to a specific tag or topic
-  * 
+  * When I'm viewing search results:
+    * I can utilize a drop-bar to sort results by age or number of votes
+
+## Upvotes and Downvotes
+
+* As a logged-in user, I want to be able to upvote or downvote Questions
+  * When I upvote or downvote:
+    * I can see the vote score update
+    * I can see how the updated vote score affects the order of the question threads as they appear on the page
+<!-- * As a logged-in user, I want to be able to upvote or downvote Responses in Question threads
+  * When I upvote or downvote:
+    * I can see the vote score update
+    * I can see how the updated vote score affects the order of the Responses in the specific Question thread as they appear on the page -->
