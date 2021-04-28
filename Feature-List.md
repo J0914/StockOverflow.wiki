@@ -31,7 +31,7 @@ Stock Overflow, a Stack Overflow clone, is a website for users to ask questions 
 
 <h2>6. Searches</h2>
 <li>All users can search for questions</li>
-<li>Searches can be sorted by newest and votes and possibly relevance</li>
+<li>Searches can be sorted by newest and votes.</li>
 
 
 
