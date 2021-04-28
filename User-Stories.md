@@ -28,5 +28,45 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying recent question threads.
       * So that I can easily log out to keep my information secure.
+
+### Demo User
+
+* As an unregistered and unauthorized user, I can see question threads with responses by users.
+  * When I'm on either the `/signup` or `/login` pages:
+    * I can click on the Demo User button to log me in, which gives me increased accessibility to the site.
+      * So that
+  * When I use the search feature, I can query the website to find question threads and answers that are related to my question.
+
+## Questions and Responses
+
+### Ask a Question and Start a Question Thread
+
+* As a logged-in user, I want to be able to ask a question on Stock Overflow.
+  * When I'm on the `/new-question` page:
+    * I can write and submit a new Question
+      * So that it will create a new thread where I can seek answers from other users.
+
+### Viewing Question Threads
+
+* As a logged-in or logged-out user, I want to be able to view all Question threads and see their associated Responses
+  * When I'm on the `/questions` page:
+    * I can view 15 Questions at a time.
+      * So that I can follow their links to their associated Threads
+* As a logged-in or logged-out user, I want to be able to view a specific Question Thread and its associated responses and upvotes/
+  * When I'm on the `/questions/:id` page:
+    * I can view all responses to a specific question.
+* As a logged-in user, I can upvote or downvote Responses in Question threads
+  * When I'm on the `/questions/:id` page:
+    * I can upvote or downvote a specific Question
+    * I can upvote or downvote Responses
+    * I can Respond to the specific Question
+    <!-- * I can Respond to other Responses -->
+
+### Some Details about Responses
+
+## Search
+
+* As a logged-in or logged-out user, I want to be able to use the search bar to locate information related to a specific tag or topic
+  * 
