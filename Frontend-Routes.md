@@ -1,77 +1,55 @@
-# API Documentation
+# Frontend Routes
 
-## API Routes
+## User-Facing Routes
 
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+## `/login`
 
-### QUESTIONS
+### Log-In Page
 
-<!-- Front End -->
+This page displays a log-in form.
 
-* A logged-in or logged-out user can see a list of all the questions
+* `GET /users/login`
+* `POST /users/login`
 
-    * `GET /api/questions`
+## `/logout`
 
+### Log-Out Page
 
-* A logged-in or logged-out user can click on a question thread to see the thread's contents
+This page displays a log-out confirmation.
 
-    * `GET /api/questions/:id`
+* `GET /users/logout`
 
-*
+## `/signup`
 
+### Sign-Up Page
 
-BACK END STUFF
-delete a question
-`DELETE /api/questions/:id`
+This page displays a sign-up form.
 
-edit a question
-`DELETE /api/questions/:id`
+* `GET /users/signup`
+* `POST /users/signup`
 
-delete a response (a div has an id corresponding to the response)
-`DELETE /api/responses/:id` (is this right?)
+## `/questions`
 
-edit a response
-`PATCH /api/responses/:id` (it might need to be PUT?)
+### Main Questions Page
 
-upvote/downvote on a question
-`POST /api/questions/:id`
+This page displays a list of all the active questions.
 
-upvote/downvote on a response
-`POST /api/responses/:id`
+* `GET /questions/`
 
+## `/questions/ask`
 
-FRONT END STUFF
-sign-up
-`GET /users/signup`
-`POST /users/signup`
+### New Question Form
 
-log-in
-`GET /users/login`
-`POST /users/login`
+This page displays a form to create a new question
 
-log-out
-`GET /users/logout`
+* `GET /questions/ask`
+* `POST /questions/ask/submit`
 
-create question
-`GET /questions/`
+## `/questions/:id/`
 
-respond to a question
-`POST /questions/:id/response/submit`
+### Respond
 
+This page displays a specific Question thread and its responses, and includes a form where users can submit a new response to the question.
 
-
-/questions
-
-    * shows all the questions
-
-/questions/:id
-
-    * shows a specific question
-
-/users
-
-    * shows all the users
-
-/users/signup
-
-    * signs up a new user
+* `GET /questions/:id/`
+* `POST /questions/:id/response/submit`
