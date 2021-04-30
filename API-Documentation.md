@@ -24,22 +24,54 @@ BACK END STUFF
 delete a question
 `DELETE /api/questions/:id`
 
-delete a response
-`DELETE /api/questions/:id/responses/:resid` (is this right?)
+edit a question
+`DELETE /api/questions/:id`
 
-upvote/downvote
-`POST /`
+delete a response (a div has an id corresponding to the response)
+`DELETE /api/responses/:id` (is this right?)
+
+edit a response
+`PATCH /api/responses/:id` (it might need to be PUT?)
+
+upvote/downvote on a question
+`POST /api/questions/:id`
+
+upvote/downvote on a response
+`POST /api/responses/:id`
 
 
 FRONT END STUFF
 sign-up
+`GET /users/signup`
+`POST /users/signup`
 
 log-in
+`GET /users/login`
+`POST /users/login`
 
 log-out
+`GET /users/logout`
 
 create question
+`GET /questions/`
 
 respond to a question
+`POST /questions/:id/response/submit`
 
-up/downvote
+
+
+/questions
+
+    * shows all the questions
+
+/questions/:id
+
+    * shows a specific question
+
+/users
+
+    * shows all the users
+
+/users/signup
+
+    * signs up a new user
