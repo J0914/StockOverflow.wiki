@@ -2,7 +2,7 @@
 
 ## MVP List
 
-Stock Overflow, a Stack Overflow clone, is a website for users to ask questions ##about cryptocurrency.
+Stock Overflow, a Stack Overflow clone, is a website for users to ask questions the stock market with a focus on crypto currency.
 
 ### New Account Creation, Login, Logout, Demo Login
 
