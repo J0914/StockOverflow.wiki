@@ -1,47 +1,45 @@
-<h1>MVP Feature List</h1>
+# MVP Feature List
 
-<h2>MVP List</h2>
+## MVP List
 
 Stock Overflow, a Stack Overflow clone, is a website for users to ask questions ##about cryptocurrency.
 
-<h2>1. New account creation, log in, log out, and guest/demo login</h2>
-<li>Users can sign up, log in, and log out.</li>
-<li>Users can use a demo log in to try the site.</li>
-<li>Users can't use certain features without logging in (like commenting and upvoting/downvoting posts).</li>
-<li>Logged in users are directed to their profile page which displays the most upvoted questions.</li>
-<li>Logged out users are directed to a page displaying several recent questions.</li>
+### New Account Creation, Login, Logout, Demo Login
 
-<h2>2. Hosting On Heroku </h2>
+* Users can create a new account, login, and logout.
+* Users can use a demo login to try the site!
+* Users can't ask questions or respond to questions unless they are logged in.
+* Logged in users can edit their password.
+* Logged in users can delete their account.
 
-<h2>3. Questions</h2>
-<li>Logged in users can ask questions which creates a new thread</li>
-<li>Logged in users can edit or delete their own questions</li>
-<li>Logged in users can select a category or tag when creating a question</li>
-<li>All users can view questions</li>
+### Hosting on Heroku
 
+* If you'd like to visit a <a href="https://github.com/J0914/StockOverflow/issues">live version of the site</a>, we are hosted on Heroku!
 
-<h2>4. Responses</h2>
-<li>Logged in users can make a response to a question thread</li>
-<li>Logged in users can edit or delete their own responses</li>
-<li>All users can view responses</li>
+### Questions
 
-<h2>5. Upvote and Downvote</h2>
-<li>Logged in users can upvote or downvote a response</li>
-<li>Logged in users can upvote or downvote the questions</li>
+* Logged in users can ask questions which creates a new thread.
+* Logged in users can edit or delete their own Questions.
+* All users can view questions regardless of login status.
 
-<h2>6. Searches</h2>
-<li>All users can search for questions</li>
-<li>Searches can be sorted by newest and votes.</li>
+### Responses
 
+* Logged in users can post responses to question threads.
+* Logged in users can edit or delete their own responses.
+* All users can view responses regardless of login status.
 
+### Upvote and Downvote
 
+* Logged in users can upvote or downvote questions.
 
-<h2>7. Bonus Features</h2>
-<li>Browse questions by category</li>
-<li>Can add predetermined tags to questions</li>
-<li>Can include code snippets in answers</li>
-<li>Voting can be polymorphic</li>
+### Search
 
+* All users can search for questions using the searchbar.
+
+### Tags
+
+* Logged in users can add tags to their questions upon creation.
+* All users can click on a tag that is on a question and view a page with all questions that tag is associated with.
 
 
 
