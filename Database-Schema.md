@@ -1,0 +1,1 @@
+![](https://github.com/J0914/StockOverflow/raw/main/public/readmeImages/database-schema.png)
